@@ -1,0 +1,50 @@
+body{ 
+    font-family: 'Times New Roman', Times, serif; 
+} 
+
+#header{ 
+    background-color: #ffb1f3; 
+    padding: 15px; 
+    text-align: center;
+    color: white; 
+} 
+
+.container { 
+    max-width: 900px; 
+    margin: 0 auto; 
+} 
+
+.pengertian h2 { 
+    text-align: center; 
+    color: #ff7cbe; 
+} 
+
+.pengertian p { 
+    text-align: justify; 
+} 
+
+.jenis h2 { 
+    text-align: center; 
+    color: #ff7cbe; 
+} 
+
+.vcs-box { 
+    border: 2px solid #ff59cd98; 
+    border-radius: 8px; 
+    padding: 10px; 
+    margin: 15px 0; 
+    background-color: #fff0f5; 
+} 
+
+.vcs-box h3 { 
+    color: #ff7cbe; 
+} 
+
+.kesimpulan h2 { 
+    text-align: center; 
+    color: #ff7cbe; 
+} 
+
+.kesimpulan p { 
+    text-align: justify;
+ }
